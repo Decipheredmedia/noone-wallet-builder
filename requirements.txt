@@ -1,0 +1,5 @@
+# noone-wallet-builder uses Python stdlib only.
+# No pip dependencies required for the main build script.
+#
+# Optional (for running tests):
+# pytest>=7.0
