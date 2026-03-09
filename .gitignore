@@ -1,0 +1,32 @@
+# Build outputs
+wallet-build/
+my-wallet-build/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Android SDK local
+local.properties
+
+# Logs
+*.log
