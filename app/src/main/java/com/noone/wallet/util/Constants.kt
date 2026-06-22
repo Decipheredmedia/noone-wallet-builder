@@ -8,8 +8,8 @@ object Constants {
     const val DATABASE_NAME = "wallet_database"
     const val DATABASE_VERSION = 1
 
-    // Network
-    const val BASE_URL = "https://api.noone.wallet/"
+    // Network — replace with your actual backend URL before release
+    const val BASE_URL = "https://api.example.com/wallet/"
     const val NETWORK_TIMEOUT_SECONDS = 30L
 
     // Security
